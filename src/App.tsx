@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react';
 import { usePetStore } from './store/usePetStore';
 import { OnboardingPage } from './pages/OnboardingPage';
 import { ChatPage } from './pages/ChatPage';
@@ -8,6 +9,7 @@ function App() {
   return (
     <div className="min-h-screen">
       {isOnboarded ? <ChatPage /> : <OnboardingPage />}
+      <Analytics />
     </div>
   );
 }
